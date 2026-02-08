@@ -1,3 +1,28 @@
+// Mobile menu toggle
+const navToggle = document.querySelector('.nav-toggle');
+const navMenu = document.querySelector('.nav-menu');
+
+if (navToggle && navMenu) {
+    navToggle.addEventListener('click', () => {
+        navMenu.classList.toggle('active');
+        const icon = navToggle.querySelector('svg');
+        if (navMenu.classList.contains('active')) {
+            // Change to close icon
+            icon.innerHTML = `
+                <path d="M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            `;
+        } else {
+            // Change back to menu icon
+            icon.innerHTML = `
+                <path d="M3 12H21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M3 6H21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M3 18H21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            `;
+        }
+    });
+}
+
 // Smooth scroll for navigation links
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function (e) {
@@ -9,6 +34,17 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
                 top: offsetTop,
                 behavior: 'smooth'
             });
+            
+            // Close mobile menu if open
+            if (navMenu && navMenu.classList.contains('active')) {
+                navMenu.classList.remove('active');
+                const icon = navToggle.querySelector('svg');
+                icon.innerHTML = `
+                    <path d="M3 12H21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M3 6H21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M3 18H21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                `;
+            }
         }
     });
 });
@@ -21,8 +57,10 @@ window.addEventListener('scroll', () => {
     const currentScroll = window.pageYOffset;
     
     if (currentScroll > 100) {
-        navbar.style.boxShadow = '0 4px 6px -1px rgba(0, 0, 0, 0.1)';
+        navbar.style.background = 'rgba(10, 10, 10, 0.95)';
+        navbar.style.boxShadow = '0 4px 20px rgba(0, 0, 0, 0.3)';
     } else {
+        navbar.style.background = 'rgba(10, 10, 10, 0.9)';
         navbar.style.boxShadow = 'none';
     }
     
@@ -39,26 +77,22 @@ const observerOptions = {
 const observer = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
         if (entry.isIntersecting) {
-            entry.target.style.opacity = '1';
-            entry.target.style.transform = 'translateY(0)';
+            entry.target.classList.add('animate-in');
         }
     });
 }, observerOptions);
 
-// Observe feature cards
-document.querySelectorAll('.feature-card').forEach((card, index) => {
+// Observe service cards
+document.querySelectorAll('.service-card').forEach((card, index) => {
     card.style.opacity = '0';
     card.style.transform = 'translateY(20px)';
     card.style.transition = `opacity 0.5s ease ${index * 0.1}s, transform 0.5s ease ${index * 0.1}s`;
     observer.observe(card);
 });
 
-// Button click handlers (placeholder)
-document.querySelectorAll('.btn, .nav-cta').forEach(button => {
+// Button click handlers with ripple effect
+document.querySelectorAll('.btn').forEach(button => {
     button.addEventListener('click', function(e) {
-        // Check if it's a link with href
-        if (this.getAttribute('href')) return;
-        
         // Add ripple effect
         const ripple = document.createElement('span');
         const rect = this.getBoundingClientRect();
@@ -85,10 +119,8 @@ document.querySelectorAll('.btn, .nav-cta').forEach(button => {
         
         setTimeout(() => ripple.remove(), 400);
         
-        // Placeholder: Show alert for buttons without links
-        if (!this.closest('a')) {
-            console.log('Button clicked:', this.textContent.trim());
-        }
+        // Placeholder action
+        console.log('Button clicked:', this.textContent.trim());
     });
 });
 
@@ -106,11 +138,24 @@ document.head.appendChild(style);
 
 // Reduced motion support
 if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    document.querySelectorAll('.feature-card').forEach(card => {
+    document.querySelectorAll('.service-card').forEach(card => {
         card.style.transition = 'none';
         card.style.opacity = '1';
         card.style.transform = 'none';
     });
+    
+    // Disable glitch animations
+    document.querySelectorAll('.glitch').forEach(el => {
+        el.style.animation = 'none';
+    });
 }
 
-console.log('TechCorp website loaded successfully');
+// Terminal cursor blink simulation
+const terminalActive = document.querySelector('.terminal-active');
+if (terminalActive) {
+    setInterval(() => {
+        terminalActive.style.opacity = terminalActive.style.opacity === '0' ? '1' : '0';
+    }, 500);
+}
+
+console.log('NEXUS website loaded successfully - Built with UI Skills');

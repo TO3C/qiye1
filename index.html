@@ -3,96 +3,103 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TechCorp | 现代企业解决方案</title>
+    <title>NEXUS | 未来科技体验</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body class="dark">
     <!-- Navigation -->
     <nav class="navbar">
         <div class="nav-container">
             <a href="#" class="nav-logo">
-                <span class="logo-icon">
-                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <rect width="32" height="32" rx="8" fill="#2563EB"/>
-                        <path d="M8 12L16 8L24 12V20L16 24L8 20V12Z" stroke="white" stroke-width="2" stroke-linejoin="round"/>
-                        <path d="M16 8V16L24 12" stroke="white" stroke-width="2" stroke-linejoin="round"/>
-                        <path d="M16 16L8 12" stroke="white" stroke-width="2" stroke-linejoin="round"/>
-                    </svg>
-                </span>
-                TechCorp
+                <span class="logo-text">NEXUS</span>
             </a>
             <ul class="nav-menu">
                 <li><a href="#home">首页</a></li>
                 <li><a href="#services">服务</a></li>
-                <li><a href="#about">关于</a></li>
-                <li><a href="#contact">联系</a></li>
+                <li><a href="#about">创新</a></li>
+                <li><a href="#contact">连接</a></li>
             </ul>
-            <button class="nav-cta">开始合作</button>
+            <button class="nav-toggle">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M3 12H21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M3 6H21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M3 18H21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+            </button>
         </div>
     </nav>
 
     <!-- Hero Section -->
     <section id="home" class="hero">
-        <div class="hero-container">
+        <div class="hero-grid">
             <div class="hero-content">
-                <h1 class="hero-title">为企业创造<br><span class="highlight">卓越价值</span></h1>
-                <p class="hero-subtitle">我们提供专业的企业级解决方案，帮助您的业务实现数字化转型，提升竞争力与市场影响力。</p>
-                <div class="hero-cta-group">
-                    <button class="btn btn-primary">立即开始</button>
-                    <button class="btn btn-secondary">了解更多</button>
+                <div class="hero-badge">
+                    <span>🚀 NOW LIVE</span>
                 </div>
-                <div class="hero-stats">
-                    <div class="stat-item">
-                        <span class="stat-number">500+</span>
-                        <span class="stat-label">成功案例</span>
-                    </div>
-                    <div class="stat-item">
-                        <span class="stat-number">98%</span>
-                        <span class="stat-label">客户满意度</span>
-                    </div>
-                    <div class="stat-item">
-                        <span class="stat-number">10年</span>
-                        <span class="stat-label">行业经验</span>
-                    </div>
+                <h1 class="hero-title">重新定义<span class="glitch">数字未来</span></h1>
+                <p class="hero-subtitle">我们构建下一代数字体验，融合AI、区块链和沉浸式技术，为Z世代创造前所未有的可能性。</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary">开始探索</button>
+                    <button class="btn btn-outline">观看演示</button>
                 </div>
             </div>
             <div class="hero-visual">
-                <div class="hero-image">
-                    <svg width="100%" height="100%" viewBox="0 0 600 400" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <rect x="50" y="80" width="220" height="240" rx="16" fill="#EFF6FF"/>
-                        <rect x="70" y="100" width="180" height="120" rx="8" fill="#2563EB"/>
-                        <rect x="70" y="240" width="180" height="12" rx="4" fill="#DBEAFE"/>
-                        <rect x="70" y="260" width="140" height="12" rx="4" fill="#DBEAFE"/>
-                        <rect x="70" y="280" width="160" height="12" rx="4" fill="#DBEAFE"/>
-                        
-                        <rect x="330" y="40" width="220" height="160" rx="16" fill="#FEF3E2"/>
-                        <rect x="350" y="60" width="180" height="80" rx="8" fill="#F97316"/>
-                        <rect x="350" y="160" width="100" height="8" rx="4" fill="#FED7AA"/>
-                        
-                        <rect x="330" y="240" width="220" height="120" rx="16" fill="#ECFDF5"/>
-                        <circle cx="385" cy="295" r="35" fill="#10B981"/>
-                        <rect x="435" y="270" width="100" height="8" rx="4" fill="#A7F3D0"/>
-                        <rect x="435" y="290" width="80" height="8" rx="4" fill="#A7F3D0"/>
-                        <rect x="435" y="310" width="90" height="8" rx="4" fill="#A7F3D0"/>
-                    </svg>
+                <div class="terminal">
+                    <div class="terminal-header">
+                        <div class="terminal-dots">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                    </div>
+                    <div class="terminal-body">
+                        <div class="terminal-line">$ nexus init --future</div>
+                        <div class="terminal-line">✓ Initializing quantum core...</div>
+                        <div class="terminal-line">✓ Loading neural interface...</div>
+                        <div class="terminal-line">✓ Connecting to metaverse...</div>
+                        <div class="terminal-line terminal-active">$ _</div>
+                    </div>
                 </div>
             </div>
         </div>
+        <div class="scanline"></div>
     </section>
 
-    <!-- Features Section -->
-    <section id="services" class="features">
+    <!-- Services Section -->
+    <section id="services" class="services">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">我们的服务</h2>
-                <p class="section-subtitle">全方位的数字化解决方案，助力企业转型升级</p>
+                <h2 class="section-title">核心能力</h2>
+                <p class="section-subtitle">前沿技术驱动的创新解决方案</p>
             </div>
-            <div class="features-grid">
-                <div class="feature-card">
-                    <div class="feature-icon blue">
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M16 4V28" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M4 16L16 4L28 16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M8 20V26H14V20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M18 20V26H24V20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Web3开发</h3>
+                    <p>去中心化应用、智能合约、NFT市场和DAO治理系统开发。</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="2"/>
+                            <path d="M16 10V16L20 20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>AI集成</h3>
+                    <p>机器学习模型部署、自然语言处理和计算机视觉解决方案。</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
                         <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <rect x="4" y="8" width="24" height="16" rx="2" stroke="currentColor" stroke-width="2"/>
                             <path d="M4 12H28" stroke="currentColor" stroke-width="2"/>
@@ -101,36 +108,11 @@
                             <path d="M8 18L14 24L24 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
                         </svg>
                     </div>
-                    <h3>数字化转型</h3>
-                    <p>利用最新技术帮助企业实现业务流程数字化，提升运营效率与决策能力。</p>
-                    <a href="#" class="feature-link">了解详情</a>
+                    <h3>元宇宙体验</h3>
+                    <p>3D虚拟空间、AR/VR应用和沉浸式交互体验设计与开发。</p>
                 </div>
-                <div class="feature-card">
-                    <div class="feature-icon orange">
-                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M16 4V28" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                            <path d="M4 16L16 4L28 16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            <path d="M8 20V26H14V20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            <path d="M18 20V26H24V20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        </svg>
-                    </div>
-                    <h3>战略咨询</h3>
-                    <p>基于行业洞察与数据分析，为企业制定长期发展战略与增长路径。</p>
-                    <a href="#" class="feature-link">了解详情</a>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon green">
-                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="2"/>
-                            <path d="M16 10V16L20 20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        </svg>
-                    </div>
-                    <h3>项目管理</h3>
-                    <p>提供专业的项目管理服务，确保项目按时交付并达到预期质量标准。</p>
-                    <a href="#" class="feature-link">了解详情</a>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon purple">
+                <div class="service-card">
+                    <div class="service-icon">
                         <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path d="M8 16C8 11.5817 11.5817 8 16 8C20.4183 8 24 11.5817 24 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
                             <path d="M16 16L20 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -138,33 +120,41 @@
                             <rect x="20" y="20" width="6" height="8" rx="2" stroke="currentColor" stroke-width="2"/>
                         </svg>
                     </div>
-                    <h3>技术支持</h3>
-                    <p>7x24小时技术支持团队，为企业系统稳定运行保驾护航。</p>
-                    <a href="#" class="feature-link">了解详情</a>
+                    <h3>数据科学</h3>
+                    <p>大数据分析、实时数据可视化和预测性建模服务。</p>
                 </div>
-                <div class="feature-card">
-                    <div class="feature-icon teal">
-                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <rect x="4" y="6" width="24" height="20" rx="2" stroke="currentColor" stroke-width="2"/>
-                            <path d="M4 12H28" stroke="currentColor" stroke-width="2"/>
-                            <circle cx="8" cy="10" r="1" fill="currentColor"/>
-                            <circle cx="12" cy="10" r="1" fill="currentColor"/>
-                            <rect x="8" y="18" width="8" height="4" rx="2" stroke="currentColor" stroke-width="2"/>
-                        </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Innovation Section -->
+    <section id="about" class="innovation">
+        <div class="container">
+            <div class="innovation-content">
+                <div class="innovation-text">
+                    <h2 class="innovation-title">为<span class="highlight">Z世代</span>而生</h2>
+                    <p class="innovation-subtitle">我们理解数字原住民的需求和期望。我们的解决方案不仅仅是技术堆砌，更是文化共鸣和价值创造。</p>
+                    <div class="innovation-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">95%</span>
+                            <span class="stat-label">用户满意度</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">24/7</span>
+                            <span class="stat-label">全球支持</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">∞</span>
+                            <span class="stat-label">创新可能</span>
+                        </div>
                     </div>
-                    <h3>系统集成</h3>
-                    <p>整合企业现有系统与新平台，构建统一高效的数字化生态。</p>
-                    <a href="#" class="feature-link">了解详情</a>
                 </div>
-                <div class="feature-card">
-                    <div class="feature-icon red">
-                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M16 4L20 12L28 13L22 19L24 27L16 23L8 27L10 19L4 13L12 12L16 4Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
-                        </svg>
+                <div class="innovation-visual">
+                    <div class="glitch-image">
+                        <div class="glitch-layer glitch-layer-1"></div>
+                        <div class="glitch-layer glitch-layer-2"></div>
+                        <div class="glitch-layer glitch-layer-3"></div>
                     </div>
-                    <h3>定制开发</h3>
-                    <p>根据企业独特需求，提供量身定制的软件与应用开发服务。</p>
-                    <a href="#" class="feature-link">了解详情</a>
                 </div>
             </div>
         </div>
@@ -174,11 +164,11 @@
     <section id="contact" class="cta-section">
         <div class="container">
             <div class="cta-content">
-                <h2>准备好开始您的数字化之旅了吗？</h2>
-                <p>与我们合作，共同探索企业增长新机遇。专业团队随时为您服务。</p>
-                <div class="cta-group">
-                    <button class="btn btn-primary-large">免费咨询服务</button>
-                    <button class="btn btn-outline">预约演示</button>
+                <h2>准备好加入<span class="neon">数字革命</span>了吗？</h2>
+                <p>与我们一起塑造未来的数字世界。立即开始您的创新之旅。</p>
+                <div class="cta-buttons">
+                    <button class="btn btn-primary-large">免费咨询</button>
+                    <button class="btn btn-outline-large">预约演示</button>
                 </div>
             </div>
         </div>
@@ -187,52 +177,20 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <div class="footer-grid">
+            <div class="footer-content">
                 <div class="footer-brand">
-                    <a href="#" class="footer-logo">
-                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <rect width="32" height="32" rx="8" fill="#2563EB"/>
-                            <path d="M8 12L16 8L24 12V20L16 24L8 20V12Z" stroke="white" stroke-width="2" stroke-linejoin="round"/>
-                            <path d="M16 8V16L24 12" stroke="white" stroke-width="2" stroke-linejoin="round"/>
-                            <path d="M16 16L8 12" stroke="white" stroke-width="2" stroke-linejoin="round"/>
-                        </svg>
-                        TechCorp
-                    </a>
-                    <p class="footer-description">致力于为企业提供专业级数字化解决方案，助力业务增长与创新。</p>
+                    <div class="footer-logo">NEXUS</div>
+                    <p class="footer-desc">构建下一代数字体验</p>
                 </div>
-                <div class="footer-links">
-                    <h4>产品服务</h4>
-                    <ul>
-                        <li><a href="#">数字化转型</a></li>
-                        <li><a href="#">战略咨询</a></li>
-                        <li><a href="#">定制开发</a></li>
-                        <li><a href="#">技术支持</a></li>
-                    </ul>
-                </div>
-                <div class="footer-links">
-                    <h4>公司</h4>
-                    <ul>
-                        <li><a href="#">关于我们</a></li>
-                        <li><a href="#">团队介绍</a></li>
-                        <li><a href="#">新闻动态</a></li>
-                        <li><a href="#">加入我们</a></li>
-                    </ul>
-                </div>
-                <div class="footer-links">
-                    <h4>联系方式</h4>
-                    <ul>
-                        <li><a href="tel:400-123-4567">400-123-4567</a></li>
-                        <li><a href="mailto:contact@techcorp.com">contact@techcorp.com</a></li>
-                        <li>北京市朝阳区科技园区</li>
-                    </ul>
+                <div class="footer-social">
+                    <a href="#" class="social-link">𝕏</a>
+                    <a href="#" class="social-link">🐙</a>
+                    <a href="#" class="social-link">📸</a>
+                    <a href="#" class="social-link">💼</a>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2026 TechCorp. 保留所有权利。</p>
-                <div class="footer-legal">
-                    <a href="#">隐私政策</a>
-                    <a href="#">服务条款</a>
-                </div>
+                <p>&copy; 2026 NEXUS. Made with ❤️ for the digital generation.</p>
             </div>
         </div>
     </footer>

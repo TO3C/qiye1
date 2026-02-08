@@ -1,41 +1,49 @@
-# TechCorp 企业官网
+# NEXUS 企业官网
 
-基于 UI/UX Pro Max 技能打造的专业级扁平化设计企业官网模板。
+基于 **UI/UX Pro Max** 技能打造的 **Cyberpunk UI** 风格企业官网，专为现代年轻人设计。
 
-## 🎨 设计风格
+## 🎨 设计风格：Cyberpunk UI
 
-**Flat Design（扁平化设计）** - 基于专业UI设计系统生成
-- ✅ 清晰简洁的视觉语言
-- ✅ 专业商务蓝色主调（#2563EB）
-- ✅ 高对比度橙色CTA按钮（#F97316）
-- ✅ 无阴影、无渐变、简洁线条
-- ✅ 专业SVG图标（无emoji）
-- ✅ 优秀无障碍访问体验（WCAG AAA）
+**关键词**：霓虹、暗色模式、终端界面、HUD、科幻、故障效果、未来感、科技 noir
 
-## 📐 设计规范
+**适用场景**：游戏平台、科技产品、加密应用、科幻应用、开发者工具、娱乐
 
 ### 色彩系统
 ```
-主色：#2563EB（蓝色）
-辅助色：#3B82F6
-CTA色：#F97316（橙色）
-背景：#F8FAFC（浅灰）
-文字：#1E293B（深灰）
+主色：#00f5ff（电光蓝）
+强调色：#ff2a6d（热粉红）
+辅助色：#ffd166（黄色）
+背景：#0a0a0a（深黑）
+文字：#ffffff（白色）
 ```
 
 ### 字体系统
 ```
-标题字体：Poppins（现代几何无衬线）
-正文字体：Open Sans（清晰易读）
+标题字体：Space Grotesk（科技感无衬线）
+正文字体：DM Sans（清晰易读）
 ```
 
+## 🔥 核心特性
+
+### 视觉效果
+- **霓虹渐变** - 标题和按钮使用电光蓝到热粉红的渐变
+- **故障效果** - 主标题 "数字未来" 具有动态故障动画
+- **扫描线** - 全屏扫描线动画，营造终端界面感
+- **玻璃拟态** - 卡片使用半透明毛玻璃效果
+- **终端模拟** - Hero区包含真实的终端界面模拟
+
+### 交互体验
+- **平滑滚动** - 导航链接平滑滚动到目标区域
+- **悬停反馈** - 按钮和卡片具有丰富的悬停效果
+- **移动适配** - 完整的响应式设计，支持手机/平板/桌面
+- **动画控制** - 尊重 `prefers-reduced-motion` 用户偏好
+
 ### 页面结构
-```
-Hero区 - 核心价值主张 + 数据统计
-服务展示 - 6大核心服务卡片
-行动号召 - 醒目CTA区
-页脚 - 完整导航与联系方式
-```
+1. **Hero区域** - 霓虹标题 + 故障效果 + 终端模拟
+2. **核心能力** - 4大服务卡片（Web3、AI、元宇宙、数据科学）
+3. **创新理念** - Z世代专属 + 动态故障图像
+4. **行动号召** - 霓虹渐变CTA按钮
+5. **页脚** - 社交媒体链接（𝕏, 🐙, 📸, 💼）
 
 ## 📁 项目结构
 
@@ -43,32 +51,11 @@ Hero区 - 核心价值主张 + 数据统计
 enterprise-website/
 ├── index.html          # 主页面（语义化HTML5）
 ├── css/
-│   └── style.css       # 扁平化样式系统
+│   └── style.css       # Cyberpunk样式系统
 ├── js/
 │   └── main.js         # 交互脚本
 └── README.md           # 项目说明
 ```
-
-## ✨ 特性亮点
-
-### 视觉设计
-- 专业SVG图标（Heroicons风格）
-- 响应式网格布局
-- 清晰的信息层级
-- 高对比度配色方案
-
-### 交互体验
-- 平滑滚动导航
-- 卡片悬停效果
-- 按钮涟漪反馈
-- 滚动触发动画
-- 尊重用户动画偏好（prefers-reduced-motion）
-
-### 无障碍访问
-- 色彩对比度 4.5:1+
-- 键盘导航支持
-- 语义化HTML结构
-- ARIA标签
 
 ## 🚀 本地预览
 
@@ -76,42 +63,24 @@ enterprise-website/
 # 进入项目目录
 cd enterprise-website
 
-# 启动本地服务器（Python 3）
+# 启动本地服务器
 python3 -m http.server 8888
 
 # 在浏览器中打开
 open http://localhost:8888
 ```
 
-## 📦 GitHub Pages 部署
-
-1. 在GitHub创建新仓库（例如：techcorp-website）
-2. 推送代码：
-```bash
-git init
-git add .
-git commit -m "Initial commit"
-git branch -M main
-git remote add origin https://github.com/yourusername/techcorp-website.git
-git push -u origin main
-```
-3. 启用GitHub Pages：
-   - Settings → Pages
-   - Deploy from a branch → main branch /(root)
-   - 等待部署完成
-
 ## 📱 响应式断点
 
-- 桌面端：1280px+（3列网格）
-- 平板端：768px-1024px（2列网格）
-- 移动端：<768px（单列布局）
+- **桌面端**：1024px+（双列网格布局）
+- **平板端**：768px-1024px（优化字体大小）
+- **移动端**：<768px（单列布局 + 移动菜单）
 
-## 🛠️ 技术栈
+## ⚠️ 注意事项
 
-- HTML5（语义化标签）
-- CSS3（CSS Variables、Grid、Flexbox）
-- Vanilla JavaScript（ES6+）
-- Google Fonts（Poppins + Open Sans）
+- **性能**：动画效果较多，建议在现代浏览器中使用
+- **无障碍访问**：由于暗色+霓虹的设计，对比度可能不完全符合WCAG标准
+- **兼容性**：需要支持CSS变量和现代CSS特性的浏览器
 
 ## 🎯 浏览器支持
 
@@ -120,31 +89,37 @@ git push -u origin main
 - Safari 14+
 - Edge 80+
 
+## 🛠️ 技术栈
+
+- HTML5（语义化标签）
+- CSS3（CSS Variables、Grid、Flexbox、Backdrop Filter）
+- Vanilla JavaScript（ES6+）
+- Google Fonts（Space Grotesk + DM Sans）
+
 ## 📝 自定义指南
 
 1. **修改品牌信息**
    - 编辑 `index.html` 中的公司名称和文案
-   - 替换 SVG Logo（可使用 Figma 生成）
+   - 修改 `NEXUS` 为您的品牌名
 
-2. **调整配色方案**
+2. **调整色彩方案**
    - 修改 `css/style.css` 中的 CSS Variables
-   - 建议保持高对比度以确保可读性
+   - 可以调整主色和强调色来匹配品牌
 
-3. **添加页面内容**
-   - 在 `features` 部分添加更多服务卡片
-   - 在 `cta-section` 修改行动号召文案
+3. **添加服务内容**
+   - 在 `.services-grid` 中添加更多服务卡片
+   - 使用相同的SVG图标格式
 
 4. **SEO优化**
    - 添加 meta description
    - 配置 Open Graph 标签
-   - 添加结构化数据（JSON-LD）
 
 ## 🔄 后续版本
 
 - 添加联系表单功能
-- 集成多语言支持
-- 添加博客/新闻模块
-- 暗色模式支持
+- 集成社交媒体分享
+- 添加暗色/亮色模式切换
+- 添加更多动画效果
 
 ## 📄 许可证
 
@@ -152,4 +127,4 @@ MIT License - 可自由使用和修改
 
 ---
 
-**设计理念：** 基于 UI/UX Pro Max 技能库，采用 Flat Design 最佳实践，打造专业、现代、可访问的企业级网站模板。
+**设计理念**：基于 UI/UX Pro Max 技能库中的 Cyberpunk UI 设计规范，打造真正符合现代年轻人审美的未来科技感企业官网。
