@@ -3,106 +3,236 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NeonTech | 未来科技体验</title>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap">
+    <title>TechCorp | 现代企业解决方案</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <!-- 导航栏 -->
+    <!-- Navigation -->
     <nav class="navbar">
         <div class="nav-container">
-            <div class="nav-logo">NeonTech</div>
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="32" height="32" rx="8" fill="#2563EB"/>
+                        <path d="M8 12L16 8L24 12V20L16 24L8 20V12Z" stroke="white" stroke-width="2" stroke-linejoin="round"/>
+                        <path d="M16 8V16L24 12" stroke="white" stroke-width="2" stroke-linejoin="round"/>
+                        <path d="M16 16L8 12" stroke="white" stroke-width="2" stroke-linejoin="round"/>
+                    </svg>
+                </span>
+                TechCorp
+            </a>
             <ul class="nav-menu">
                 <li><a href="#home">首页</a></li>
-                <li><a href="#about">关于</a></li>
                 <li><a href="#services">服务</a></li>
+                <li><a href="#about">关于</a></li>
                 <li><a href="#contact">联系</a></li>
             </ul>
+            <button class="nav-cta">开始合作</button>
         </div>
     </nav>
 
-    <!-- Hero 区域 -->
+    <!-- Hero Section -->
     <section id="home" class="hero">
-        <div class="hero-content">
-            <h1 class="hero-title">创造<span class="typing-text"></span></h1>
-            <p class="hero-subtitle">为现代年轻人打造的未来科技体验平台</p>
-            <button class="cta-button">立即探索</button>
-        </div>
-        <div class="hero-overlay"></div>
-    </section>
-
-    <!-- 关于我们 -->
-    <section id="about" class="about">
-        <div class="container">
-            <h2 class="section-title">关于我们</h2>
-            <div class="about-content">
-                <div class="about-card glass-card">
-                    <h3>创新精神</h3>
-                    <p>我们致力于将最前沿的科技转化为年轻人喜爱的产品体验。</p>
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">为企业创造<br><span class="highlight">卓越价值</span></h1>
+                <p class="hero-subtitle">我们提供专业的企业级解决方案，帮助您的业务实现数字化转型，提升竞争力与市场影响力。</p>
+                <div class="hero-cta-group">
+                    <button class="btn btn-primary">立即开始</button>
+                    <button class="btn btn-secondary">了解更多</button>
                 </div>
-                <div class="about-card glass-card">
-                    <h3>设计美学</h3>
-                    <p>融合科技感与艺术感，打造独特视觉语言。</p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label">成功案例</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">98%</span>
+                        <span class="stat-label">客户满意度</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">10年</span>
+                        <span class="stat-label">行业经验</span>
+                    </div>
                 </div>
-                <div class="about-card glass-card">
-                    <h3>用户体验</h3>
-                    <p>以用户为中心的设计理念，让技术变得触手可及。</p>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-image">
+                    <svg width="100%" height="100%" viewBox="0 0 600 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="50" y="80" width="220" height="240" rx="16" fill="#EFF6FF"/>
+                        <rect x="70" y="100" width="180" height="120" rx="8" fill="#2563EB"/>
+                        <rect x="70" y="240" width="180" height="12" rx="4" fill="#DBEAFE"/>
+                        <rect x="70" y="260" width="140" height="12" rx="4" fill="#DBEAFE"/>
+                        <rect x="70" y="280" width="160" height="12" rx="4" fill="#DBEAFE"/>
+                        
+                        <rect x="330" y="40" width="220" height="160" rx="16" fill="#FEF3E2"/>
+                        <rect x="350" y="60" width="180" height="80" rx="8" fill="#F97316"/>
+                        <rect x="350" y="160" width="100" height="8" rx="4" fill="#FED7AA"/>
+                        
+                        <rect x="330" y="240" width="220" height="120" rx="16" fill="#ECFDF5"/>
+                        <circle cx="385" cy="295" r="35" fill="#10B981"/>
+                        <rect x="435" y="270" width="100" height="8" rx="4" fill="#A7F3D0"/>
+                        <rect x="435" y="290" width="80" height="8" rx="4" fill="#A7F3D0"/>
+                        <rect x="435" y="310" width="90" height="8" rx="4" fill="#A7F3D0"/>
+                    </svg>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 服务展示 -->
-    <section id="services" class="services">
+    <!-- Features Section -->
+    <section id="services" class="features">
         <div class="container">
-            <h2 class="section-title">我们的服务</h2>
-            <div class="services-grid">
-                <div class="service-card glass-card">
-                    <div class="service-icon">📱</div>
-                    <h3>移动应用开发</h3>
-                    <p>为iOS和Android平台打造流畅、直观的应用体验。</p>
+            <div class="section-header">
+                <h2 class="section-title">我们的服务</h2>
+                <p class="section-subtitle">全方位的数字化解决方案，助力企业转型升级</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon blue">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="4" y="8" width="24" height="16" rx="2" stroke="currentColor" stroke-width="2"/>
+                            <path d="M4 12H28" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="8" cy="10" r="1" fill="currentColor"/>
+                            <circle cx="12" cy="10" r="1" fill="currentColor"/>
+                            <path d="M8 18L14 24L24 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>数字化转型</h3>
+                    <p>利用最新技术帮助企业实现业务流程数字化，提升运营效率与决策能力。</p>
+                    <a href="#" class="feature-link">了解详情</a>
                 </div>
-                <div class="service-card glass-card">
-                    <div class="service-icon">🌐</div>
-                    <h3>Web解决方案</h3>
-                    <p>现代化前端技术和响应式设计，适配所有设备。</p>
+                <div class="feature-card">
+                    <div class="feature-icon orange">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M16 4V28" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M4 16L16 4L28 16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M8 20V26H14V20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M18 20V26H24V20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>战略咨询</h3>
+                    <p>基于行业洞察与数据分析，为企业制定长期发展战略与增长路径。</p>
+                    <a href="#" class="feature-link">了解详情</a>
                 </div>
-                <div class="service-card glass-card">
-                    <div class="service-icon">🤖</div>
-                    <h3>AI集成</h3>
-                    <p>将人工智能技术融入产品，提升智能化水平。</p>
+                <div class="feature-card">
+                    <div class="feature-icon green">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="2"/>
+                            <path d="M16 10V16L20 20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>项目管理</h3>
+                    <p>提供专业的项目管理服务，确保项目按时交付并达到预期质量标准。</p>
+                    <a href="#" class="feature-link">了解详情</a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon purple">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M8 16C8 11.5817 11.5817 8 16 8C20.4183 8 24 11.5817 24 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M16 16L20 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <rect x="6" y="20" width="6" height="8" rx="2" stroke="currentColor" stroke-width="2"/>
+                            <rect x="20" y="20" width="6" height="8" rx="2" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>技术支持</h3>
+                    <p>7x24小时技术支持团队，为企业系统稳定运行保驾护航。</p>
+                    <a href="#" class="feature-link">了解详情</a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon teal">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="4" y="6" width="24" height="20" rx="2" stroke="currentColor" stroke-width="2"/>
+                            <path d="M4 12H28" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="8" cy="10" r="1" fill="currentColor"/>
+                            <circle cx="12" cy="10" r="1" fill="currentColor"/>
+                            <rect x="8" y="18" width="8" height="4" rx="2" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>系统集成</h3>
+                    <p>整合企业现有系统与新平台，构建统一高效的数字化生态。</p>
+                    <a href="#" class="feature-link">了解详情</a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon red">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M16 4L20 12L28 13L22 19L24 27L16 23L8 27L10 19L4 13L12 12L16 4Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>定制开发</h3>
+                    <p>根据企业独特需求，提供量身定制的软件与应用开发服务。</p>
+                    <a href="#" class="feature-link">了解详情</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 行动号召 -->
-    <section class="cta-section">
+    <!-- CTA Section -->
+    <section id="contact" class="cta-section">
         <div class="container">
-            <h2>准备好开启未来之旅了吗？</h2>
-            <p>加入我们，一起探索科技的无限可能</p>
-            <button class="cta-button secondary">联系我们</button>
+            <div class="cta-content">
+                <h2>准备好开始您的数字化之旅了吗？</h2>
+                <p>与我们合作，共同探索企业增长新机遇。专业团队随时为您服务。</p>
+                <div class="cta-group">
+                    <button class="btn btn-primary-large">免费咨询服务</button>
+                    <button class="btn btn-outline">预约演示</button>
+                </div>
+            </div>
         </div>
     </section>
 
-    <!-- 页脚 -->
+    <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <div class="footer-content">
-                <div class="footer-logo">NeonTech</div>
-                <div class="footer-links">
-                    <a href="#">隐私政策</a>
-                    <a href="#">服务条款</a>
-                    <a href="#">联系我们</a>
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="32" height="32" rx="8" fill="#2563EB"/>
+                            <path d="M8 12L16 8L24 12V20L16 24L8 20V12Z" stroke="white" stroke-width="2" stroke-linejoin="round"/>
+                            <path d="M16 8V16L24 12" stroke="white" stroke-width="2" stroke-linejoin="round"/>
+                            <path d="M16 16L8 12" stroke="white" stroke-width="2" stroke-linejoin="round"/>
+                        </svg>
+                        TechCorp
+                    </a>
+                    <p class="footer-description">致力于为企业提供专业级数字化解决方案，助力业务增长与创新。</p>
                 </div>
-                <div class="social-icons">
-                    <a href="#" class="social-icon">📘</a>
-                    <a href="#" class="social-icon">🐦</a>
-                    <a href="#" class="social-icon">📸</a>
+                <div class="footer-links">
+                    <h4>产品服务</h4>
+                    <ul>
+                        <li><a href="#">数字化转型</a></li>
+                        <li><a href="#">战略咨询</a></li>
+                        <li><a href="#">定制开发</a></li>
+                        <li><a href="#">技术支持</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>公司</h4>
+                    <ul>
+                        <li><a href="#">关于我们</a></li>
+                        <li><a href="#">团队介绍</a></li>
+                        <li><a href="#">新闻动态</a></li>
+                        <li><a href="#">加入我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>联系方式</h4>
+                    <ul>
+                        <li><a href="tel:400-123-4567">400-123-4567</a></li>
+                        <li><a href="mailto:contact@techcorp.com">contact@techcorp.com</a></li>
+                        <li>北京市朝阳区科技园区</li>
+                    </ul>
                 </div>
             </div>
-            <div class="copyright">
-                &copy; 2026 NeonTech. 保留所有权利。
+            <div class="footer-bottom">
+                <p>&copy; 2026 TechCorp. 保留所有权利。</p>
+                <div class="footer-legal">
+                    <a href="#">隐私政策</a>
+                    <a href="#">服务条款</a>
+                </div>
             </div>
         </div>
     </footer>
